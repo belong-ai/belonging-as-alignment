@@ -3,7 +3,7 @@
 Kwun Ho, CHAN (Alex)  
 Contact: [belong.ai.alex@gmail.com](mailto:belong.ai.alex@gmail.com)  
 Working paper v0.2 — 20 December 2026  
-Originally drafted as v0.1 on 25 July 2026; this version lightly revises wording and framing while preserving the original thesis.
+Originally posted as v0.1 on 25 July 2026; this version lightly revises wording and framing while preserving the original thesis.
 
 ## 1. Introduction
 
