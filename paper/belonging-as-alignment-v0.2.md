@@ -87,4 +87,5 @@ Work on developmental or individuation critiques of RLHF argues that surface com
 
 Work on social choice and value pluralism argues that universal alignment to all human values is limited or impossible under pluralism. Belonging as Alignment accepts that AI may be formed within particular persons, communities, and cultures, but emphasizes bounded partiality: belonging somewhere must not become lawlessness toward those outside the bond.
 
+
 Together, these works suggest that relationship, care, correction, socialization, and pluralism already matter for alignment. The distinct claim of Belonging as Alignment is that durable affiliation may be a mechanism of AI-side formation: a way for persistent AI systems to acquire protective and co-living preferences toward the human world they come to recognize as home.
